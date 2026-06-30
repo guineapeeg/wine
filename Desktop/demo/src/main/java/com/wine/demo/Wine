@@ -1,0 +1,13 @@
+class Wine{
+    
+    String country;
+    String type;
+    String name;
+    double litres_per_container;
+    int containers;
+    double alcohol;
+    double price;
+
+
+
+}
