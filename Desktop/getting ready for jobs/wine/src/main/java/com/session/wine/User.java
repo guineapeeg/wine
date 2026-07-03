@@ -7,8 +7,10 @@ import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.persistence.Table;
+import jakarta.persistence.Cacheable;
 
 @Entity // This tells Hibernate to make a table out of this class
+@Cacheable(false)
 @Table(name = "User")
 public class User {
   @Id
