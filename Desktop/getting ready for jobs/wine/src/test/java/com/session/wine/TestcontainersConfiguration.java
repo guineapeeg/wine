@@ -1,4 +1,4 @@
-package com.example.wine;
+package com.session.wine;
 
 import org.springframework.boot.test.context.TestConfiguration;
 import org.springframework.boot.testcontainers.service.connection.ServiceConnection;

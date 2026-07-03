@@ -1,4 +1,4 @@
-package com.example.wine;
+package com.session.wine;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
